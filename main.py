@@ -8,7 +8,7 @@ LINE = "At 3%, my phone becomes a hostage negotiator: it dims its own screen, ki
 
 
 def main() -> None:
-    """Print the one-line comedy entry."""
+    """Print the one-line comedy entry to standard output."""
     print(LINE)
 
 
