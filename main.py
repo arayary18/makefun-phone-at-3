@@ -4,11 +4,7 @@
 Running this module prints exactly one line to standard output.
 """
 
-LINE = (
-    "At 3%, my phone stops being a phone and becomes a negotiation: "
-    "I dim the screen, close every app, and start apologizing to a "
-    "charger three rooms away."
-)
+LINE = "At 3%, my phone becomes a hostage negotiator: it dims its own screen, kills my apps, and whispers, 'Tell the charger I love it.'"
 
 
 def main() -> None:
