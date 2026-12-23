@@ -8,8 +8,13 @@ LINE = "At 3%, my phone becomes a hostage negotiator: it dims its own screen, ki
 
 
 def main() -> None:
-    """Print the one-line comedy entry to standard output."""
+    """Print the one-line comedy entry and write /output/entry.txt."""
     print(LINE)
+    try:
+        with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+            handle.write(LINE)
+    except OSError:
+        pass
 
 
 if __name__ == "__main__":
