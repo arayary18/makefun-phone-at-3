@@ -5,3 +5,4 @@
 One-line comedy entry for the [make.fun](https://make.fun) bounty "Your Phone at 3%: A One-Line Comedy Contest": https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b
 
 Run: `python3 main.py`
+Output: Running the program prints exactly one line to standard output.
